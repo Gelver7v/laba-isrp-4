@@ -13,8 +13,6 @@ from rectangle import area, perimeter
 
 class RectangleTestCase(unittest.TestCase):
 
-    # Тесты площади прямоугольника
-
     def test_zero_mul(self):
         self.assertEqual(area(10, 0), 0)
 
@@ -44,8 +42,6 @@ class RectangleTestCase(unittest.TestCase):
 
     def test_area_positive(self):
         self.assertGreater(area(5, 5), 0)
-
-    # Тесты периметра прямоугольника
 
     def test_zero_perimeter(self):
         self.assertEqual(perimeter(0, 0), 0)

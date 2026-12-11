@@ -13,8 +13,6 @@ from triangle import area, perimeter
 
 class TriangleTestCase(unittest.TestCase):
 
-    # Тесты площади треугольника
-
     def test_area_zero_base(self):
         self.assertEqual(area(0, 5), 0)
 
@@ -41,8 +39,6 @@ class TriangleTestCase(unittest.TestCase):
 
     def test_area_scaling(self):
         self.assertEqual(area(8, 6), 2 * area(4, 6))
-
-    # Тесты периметра треугольника
 
     def test_perimeter_zero(self):
         self.assertEqual(perimeter(0, 0, 0), 0)

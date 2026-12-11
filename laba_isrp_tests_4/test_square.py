@@ -13,8 +13,6 @@ from square import area, perimeter
 
 class SquareTestCase(unittest.TestCase):
 
-    # Тесты площади квадрата
-
     def test_area_zero(self):
         self.assertEqual(area(0), 0)
 
@@ -38,8 +36,6 @@ class SquareTestCase(unittest.TestCase):
 
     def test_area_scaling(self):
         self.assertEqual(area(4), 4 * area(2))
-
-    # Тесты периметра квадрата
 
     def test_perimeter_zero(self):
         self.assertEqual(perimeter(0), 0)

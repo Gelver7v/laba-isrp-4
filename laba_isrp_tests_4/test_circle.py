@@ -13,8 +13,6 @@ from circle import area, perimeter
 
 class CircleTestCase(unittest.TestCase):
 
-    # Тесты площади круга
-
     def test_area_zero(self):
         self.assertEqual(area(0), 0)
 
@@ -38,8 +36,6 @@ class CircleTestCase(unittest.TestCase):
 
     def test_area_scaling(self):
         self.assertAlmostEqual(area(4), 4 * area(2))
-
-    # Тесты периметра круга
 
     def test_perimeter_zero(self):
         self.assertEqual(perimeter(0), 0)
