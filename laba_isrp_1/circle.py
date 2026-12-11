@@ -25,5 +25,5 @@ def perimeter(r):
             Возращаемое значение:
                     perimeter: длина окружности (float)
     '''
-    return 2 * math.pi * r
+    return  math.pi * r
 
